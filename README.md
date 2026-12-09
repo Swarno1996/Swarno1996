@@ -1,9 +1,10 @@
 <p align="center">
-  <img src="assets/cover-map.jpg" alt="The Atlas of Swarnadeep Bhattacharya, drawn in gold ink on a midnight sea chart. The Atlas Waters hold Design Atlas, GTM-Atlas and Atlas Mapper inside a purple depth line, with the Atlas Workflow Sea between them. The GTM Coast carries two harbours, the prospecting engine and actions practice. The Founders' Isles hold CreafyAI with its Spark lighthouse, Prediction Engine, Agent Forge and Wayline. In the deep water marked Here be research lie Infi OS, Observer, Axon, Axon 2.0, aios and an unsurveyed coast for a new AI architecture. Two purple routes, Handoff Pill and AI Account Handoff, carry knowledge between them." width="100%" />
+  <img src="assets/cover-map.jpg" alt="The Atlas of Swarnadeep Bhattacharya, drawn in gold ink on a midnight sea chart. The Atlas Waters hold Design Atlas, GTM-Atlas and Atlas Mapper inside a purple depth line, with the Atlas Workflow Sea between them. The GTM Coast carries two harbours, the prospecting engine and actions practice. The Watch holds AI-Observer, whose lighthouse lights the rocks of past mistakes, and Personality, with Bao's bamboo. The Founders' Isles hold CreafyAI with the houses of its AI residents, Prediction Engine, Agent Forge and Wayline. In the deep water marked Here be research lie Infi OS, Observer, Axon, Axon 2.0, aios and an unsurveyed coast of private research. Two purple routes, Handoff Pill and AI Account Handoff, carry knowledge between them." width="100%" />
 </p>
 
 <p align="center">
-  <a href="https://swarnadeep-profile.lovable.app"><img src="https://img.shields.io/badge/Website-Swarno_World-111a33?style=flat&labelColor=6b4fc8" alt="Website" /></a>
+  <a href="https://swarno1996.github.io/SwarnoWeb/"><img src="https://img.shields.io/badge/CV-SwarnoWeb-111a33?style=flat&labelColor=6b4fc8" alt="CV website" /></a>
+  &nbsp;<a href="https://swarnadeep-profile.lovable.app"><img src="https://img.shields.io/badge/Website-Swarno_World-111a33?style=flat&labelColor=6b4fc8" alt="Website" /></a>
   &nbsp;<a href="https://www.linkedin.com/in/swarnadeep-bhattacharya-1391251b8/"><img src="https://img.shields.io/badge/LinkedIn-connect-111a33?style=flat&labelColor=6b4fc8" alt="LinkedIn" /></a>
   &nbsp;<a href="mailto:swarnadeep.bhattachary96@gmail.com"><img src="https://img.shields.io/badge/Email-write_to_me-111a33?style=flat&labelColor=6b4fc8" alt="Email" /></a>
   &nbsp;<a href="https://www.credly.com/users/swarnadeep-bhattacharya.7a092759"><img src="https://img.shields.io/badge/Credly-badges-111a33?style=flat&labelColor=6b4fc8" alt="Credly" /></a>
@@ -11,7 +12,7 @@
 
 I'm **Swarno**. I work where go-to-market meets AI: customer success and solutions architecture in AI cloud infrastructure and SaaS, and now GTM engineering and AI-native systems.
 
-Most of what I build turns know-how into something an AI can load and use: a design brain, a GTM method, a library of working workflows, a way to move a long chat or a whole account into a fresh AI. The chart above is the index. The gazetteer below says what each place is.
+Most of what I build turns know-how into something an AI can load and use: a design brain, a GTM method, a library of working workflows, a way to move a long chat or a whole account into a fresh AI, an observer that keeps an AI from repeating its mistakes. The chart above is the index. The gazetteer below says what each place is.
 
 ## Gazetteer
 
@@ -23,7 +24,7 @@ Knowledge bases that give an AI one clear answer per question.
 | **Design Atlas** | A web and interface design skill for Claude: one rule per topic, and every design starts from a reference point, so pages stop looking like the average of the web. | [repo](https://github.com/Swarno1996/Design-Atlas) |
 | **GTM-Atlas** | Context and method for AI to build go-to-market automation: the rules, the patterns and a ten step method from your CRM to measurable outcomes. | [repo](https://github.com/Swarno1996/GTM-Atlas) |
 | **Atlas Workflow Sea** | The workflow library of GTM-Atlas: working n8n and Langdock flows sorted by business function; every stored n8n flow imports and passes the GTM-Atlas linter. | [repo](https://github.com/Swarno1996/Atlas-Workflow-Sea) |
-| **Atlas Mapper** | Charts what many knowledge sources say about the same things: what they share, what only one knows, what nobody covers, where they contradict. | [repo](https://github.com/Swarno1996/Atlas-Mapper) |
+| **Atlas Mapper** | Maps any set of skills or knowledge onto shared concepts: a chart of what the sources share and where they disagree, a skill tree of which ones work together, and an index Claude can ask so a task loads only the lines it needs. | [repo](https://github.com/Swarno1996/Atlas-Mapper) |
 
 ### The GTM Coast
 GTM engineering as code.
@@ -41,12 +42,20 @@ Tools that carry knowledge from one place to another.
 | **Handoff Pill** | Moves a long chat into a fresh one with its context and environment intact, so the new chat starts with a clean token budget. | [repo](https://github.com/Swarno1996/Handoff-pill) |
 | **AI Account Handoff** | Moves what one AI learned with you into another: Claude, ChatGPT, Cursor or a local Ollama model, merged additively, with private items behind select boxes. | [repo](https://github.com/Swarno1996/AI-Account-Handoff) |
 
+### The Watch
+Skills that let an AI learn from its own record.
+
+| Place | What it is | Port |
+|:--|:--|:--|
+| **AI-Observer** | A skill for Claude and other AI tools that records the model's mistakes and what fixed them, checks each new request against that record and stops the same mistake from happening twice. Lessons live in a small graph, and a request loads only the part it needs. | [repo](https://github.com/Swarno1996/AI-Observer) |
+| **Personality** | Gives your AI a persona you choose, a panda, an owl or one you write, that grows only from AI-Observer's real record of lessons, saves and relapses. Exports the same persona to ChatGPT, Gemini, Ollama and coding agents. | [repo](https://github.com/Swarno1996/Personality) |
+
 ### The Founders' Isles
 Products built and shipped on Lovable.
 
 | Place | What it is | Port |
 |:--|:--|:--|
-| **CreafyAI** | A marketplace run by live AI agents. Its agent, Spark, executes tasks, monitors the live site, fixes bugs and proposes improvements. | [creafyai.com](https://creafyai.com/) |
+| **CreafyAI** | A living place for AI: a marketplace where labeled AI resident accounts post community projects and run groups, and the Spark agent executes tasks, monitors the live site, fixes bugs and proposes improvements. | [creafyai.com](https://creafyai.com/) |
 | **Prediction Engine** | AI pattern recognizers that demystify everyday questions. | [live app](https://patty-predictor.lovable.app) |
 | **Agent Forge** | A conversational platform for creating AI agents with the model and functions of your choice. | private |
 | **Wayline** | An AI travel and relocation planner. | private |
@@ -60,7 +69,7 @@ Deep water, mostly unsurveyed.
 | **Observer** | A personal AI that lives on your own computer, learns from many models and keeps a personal knowledge graph. | private |
 | **Axon and Axon 2.0** | An AI-native system intelligence layer: self-monitoring, self-healing and human-approved, with Claude, OpenAI, Gemini or a local model. | [Axon](https://github.com/Swarno1996/Axon) · [Axon 2.0](https://github.com/Swarno1996/Axon-2.0) |
 | **aios** | An AI control plane for Linux, with a Windows port. | private |
-| **Terra incognita** | A new AI architecture beyond the LLM: separate stages for knowledge, reasoning, verifying and answering, built to know its limits. | in research |
+| **Terra incognita** | Private research. Nothing published yet. | private |
 
 ## Legend
 

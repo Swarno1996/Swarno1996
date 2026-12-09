@@ -156,6 +156,40 @@ def compass(cx, cy, R):
     out.append(text(cx, cy - R - 14, "N", "sc", 30, PALE, "middle"))
 
 
+def houses(x, y):
+    """CreafyAI's AI residents: a small settlement."""
+    for i, (dx, h) in enumerate(((-26, 20), (0, 26), (26, 18))):
+        bx = x + dx
+        out.append(stroke([(bx - 10, y), (bx - 10, y - h), (bx, y - h - 11), (bx + 10, y - h), (bx + 10, y)], 2.0, "hs%d" % i, color=PALE, taper=0))
+        out.append('<rect x="%s" y="%s" width="5" height="6" fill="%s"/>' % (fmt(bx - 2.5), fmt(y - h + 6), GOLD))
+
+
+def beacon(x, y):
+    """AI-Observer's lighthouse: one beam onto the rocks of past mistakes, each with its buoy."""
+    out.append('<defs><linearGradient id="beam" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="%s" stop-opacity="0.34"/>'
+               '<stop offset="1" stop-color="%s" stop-opacity="0"/></linearGradient></defs>' % (GOLD, GOLD))
+    edge_a = jitter_line([(x + 4, y - 48), (x + 200, y - 118)], 1.2, "be1", 6)
+    edge_b = jitter_line([(x + 200, y + 34), (x + 4, y - 44)], 1.2, "be2", 6)
+    out.append('<path d="%s" fill="url(#beam)"/>' % path_d(edge_a + edge_b, True))
+    out.append(stroke([(x - 9, y), (x - 5, y - 40), (x + 5, y - 40), (x + 9, y)], 2.4, "bl", color=PALE, taper=0))
+    out.append('<circle cx="%s" cy="%s" r="5" fill="%s"/>' % (fmt(x), fmt(y - 46), GOLD))
+    for i, (rx, ry) in enumerate(((x + 120, y - 75), (x + 150, y - 25), (x + 125, y + 20))):
+        rock = [(rx - 12, ry + 4), (rx - 6, ry - 8), (rx + 3, ry - 11), (rx + 12, ry + 4)]
+        out.append(stroke(rock, 2.2, "rk%d" % i, color=PALE, taper=0))
+        out.append('<circle cx="%s" cy="%s" r="4.5" fill="%s"/>' % (fmt(rx + 22), fmt(ry - 2), PURPLE))
+
+
+def bamboo(x, y):
+    """Personality: Bao's bamboo, a leaf for each tier."""
+    for i, (dx, h) in enumerate(((-14, 46), (0, 58), (14, 40))):
+        bx = x + dx
+        out.append(stroke([(bx, y), (bx + 1, y - h)], 2.2, "bb%d" % i, color=PALE, taper=0.15))
+        for k in range(1, h // 14 + 1):
+            out.append('<line x1="%s" y1="%s" x2="%s" y2="%s" stroke="%s" stroke-width="1.6"/>' % (fmt(bx - 3), fmt(y - k * 14), fmt(bx + 4), fmt(y - k * 14), GOLD))
+        side = 1 if i % 2 == 0 else -1
+        out.append(stroke([(bx, y - h + 8), (bx + side * 14, y - h - 2), (bx + side * 22, y - h + 4)], 2.0, "lf%d" % i, color=GOLD, taper=0.5))
+
+
 # ---------------------------------------------------------------- the plate
 out.append(night_paper())
 rose(1420, 1120, 0)
@@ -182,7 +216,9 @@ land("gtm-coast", 1830, 470, 175, 105)
 land("creafyai", 470, 960, 135, 85)
 land("prediction", 250, 1150, 78, 46)
 land("forge", 640, 1175, 82, 44)
-land("wayline", 205, 830, 70, 44)
+land("wayline", 200, 860, 66, 42)
+land("ai-observer", 240, 450, 132, 64)
+land("personality", 300, 610, 112, 48)
 land("infi", 1990, 950, 160, 100)
 land("observer", 2210, 760, 70, 46)
 land("aios", 2240, 1150, 55, 36)
@@ -199,7 +235,8 @@ out.append(curved_text([(660, 860), (880, 790), (1080, 815)], "Handoff Pill, cha
 out.append(curved_text([(1250, 160), (1650, 150), (2050, 195)], "AI Account Handoff, account to any AI", "italic", 27, PURPLE, 4))
 
 # marks
-lighthouse(520, 930)
+houses(500, 932)
+beacon(352, 432)
 tower(2215, 745)
 anchor(1700, 410, "a1")
 anchor(1960, 520, "a2")
@@ -214,19 +251,24 @@ label(960, 895, "Atlas Mapper", None, 23)
 label(1835, 485, "The GTM Coast", None, 30)
 out.append(text(1700, 368, "prospecting engine", "italic", 22, GOLD, "middle"))
 out.append(text(1975, 592, "actions practice", "italic", 22, GOLD, "middle"))
-label(455, 985, "CreafyAI", "and the Spark light", 30)
+label(455, 985, "CreafyAI", "a living place for AI", 30)
 label(250, 1230, "Prediction Engine", None, 22)
 label(640, 1255, "Agent Forge", None, 22)
-label(205, 910, "Wayline", None, 22)
+label(200, 938, "Wayline", None, 22)
 label(1990, 960, "Infi OS", "an AI-native OS from scratch", 36)
 label(2210, 840, "Observer", None, 22)
 label(2220, 1215, "aios", None, 22)
 label(1650, 1100, "Axon", None, 22)
 out.append(text(1800, 1250, "Axon 2.0", "sc", 22, PALE, "middle", spacing=4))
 out.append(text(2020, 1177, "terra incognita", "italic", 22, GOLD, "middle"))
-out.append(text(2020, 1202, "a new AI architecture", "italic", 20, GOLD, "middle"))
+out.append(text(2020, 1202, "private research", "italic", 20, GOLD, "middle"))
 out.append(curved_text([(1560, 830), (1700, 760), (1880, 735)], "Here be research", "italic", 28, PALE, 6, 0.85))
-out.append(curved_text([(140, 760), (330, 700), (540, 760)], "The Founders' Isles", "italic", 30, PALE, 8))
+out.append(curved_text([(330, 790), (520, 745), (700, 800)], "The Founders' Isles", "italic", 28, PALE, 7))
+
+bamboo(300, 630)
+label(232, 470, "AI-Observer", None, 22)
+label(300, 702, "Personality", None, 22)
+out.append(curved_text([(110, 380), (260, 345), (420, 355)], "The Watch", "italic", 30, PURPLE, 10))
 
 # cartouche
 cx0, cy0, cw, ch = 90, 90, 640, 200
