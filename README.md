@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="assets/cover-map.jpg" alt="The Atlas of Swarnadeep Bhattacharya, drawn in gold ink on a midnight sea chart. The Atlas Waters hold Design Atlas, GTM-Atlas and Atlas Mapper inside a purple depth line, with the Atlas Workflow Sea between them. The GTM Coast carries two harbours, the prospecting engine and actions practice. The Watch holds AI-Observer, whose lighthouse lights the rocks of past mistakes, and Personality, with Bao's bamboo. The Founders' Isles hold CreafyAI with the houses of its AI residents, Prediction Engine, Agent Forge and Wayline. In the deep water marked Here be research lie Infi OS, Observer, Axon, Axon 2.0, aios and an unsurveyed coast of private research. Two purple routes, Handoff Pill and AI Account Handoff, carry knowledge between them." width="100%" />
+  <picture>
+    <source srcset="assets/cover-map.webp" type="image/webp" />
+    <img src="assets/cover-map.jpg" alt="A slow swell rolls across the chart as if it lay on moving water. The Atlas of Swarnadeep Bhattacharya, drawn in gold ink on a midnight sea chart. The Atlas Waters hold Design Atlas, Design Templates, GTM-Atlas, Atlas Mapper, Harness Atlas and Video Atlas inside a purple depth line, with the Atlas Workflow Sea between them. The GTM Coast carries two harbours, the prospecting engine and actions practice. The Watch holds AI-Observer, whose lighthouse lights the rocks of past mistakes, and Personality, with Bao's bamboo. The Founders' Isles hold CreafyAI with the houses of its AI residents, Prediction Engine, Agent Forge and Wayline. In the deep water marked Here be research lie Infi OS, Observer, Axon, Axon 2.0, aios and an unsurveyed coast of private research. Two purple routes, Handoff Pill and AI Account Handoff, carry knowledge between them." width="100%" />
+  </picture>
 </p>
 
 <p align="center">
@@ -12,7 +15,7 @@
 
 I'm **Swarno**. I work where go-to-market meets AI: customer success and solutions architecture in AI cloud infrastructure and SaaS, and now GTM engineering and AI-native systems.
 
-Most of what I build turns know-how into something an AI can load and use: a design brain, a GTM method, a library of working workflows, a way to move a long chat or a whole account into a fresh AI, an observer that keeps an AI from repeating its mistakes. The chart above is the index. The gazetteer below says what each place is.
+Most of what I build turns know-how into something an AI can load and use: a design brain, a GTM method, a way to improve an agent's harness from its own runs, a library of working workflows, a way to move a long chat or a whole account into a fresh AI, an observer that keeps an AI from repeating its mistakes. The chart above is the index. The gazetteer below says what each place is.
 
 ## Gazetteer
 
@@ -24,7 +27,10 @@ Knowledge bases that give an AI one clear answer per question.
 | **Design Atlas** | A web and interface design skill for Claude: one rule per topic, and every design starts from a reference point, so pages stop looking like the average of the web. | [repo](https://github.com/Swarno1996/Design-Atlas) |
 | **GTM-Atlas** | Context and method for AI to build go-to-market automation: the rules, the patterns and a ten step method from your CRM to measurable outcomes. | [repo](https://github.com/Swarno1996/GTM-Atlas) |
 | **Atlas Workflow Sea** | The workflow library of GTM-Atlas: working n8n and Langdock flows sorted by business function; every stored n8n flow imports and passes the GTM-Atlas linter. | [repo](https://github.com/Swarno1996/Atlas-Workflow-Sea) |
+| **Design Atlas Templates** | Website templates made with Design Atlas. Each starts from an effect named in a few words, such as a crystal glass spiral, particle scatter or bas-relief, built as real animation, with the recipe for making the next one. | [repo](https://github.com/Swarno1996/Design-Atlas-Templates) |
 | **Atlas Mapper** | Maps any set of skills or knowledge onto shared concepts: a chart of what the sources share and where they disagree, a skill tree of which ones work together, and an index Claude can ask so a task loads only the lines it needs. | [repo](https://github.com/Swarno1996/Atlas-Mapper) |
+| **Harness Atlas** | A method for improving an AI agent's harness from evidence in its own runs: a cheap check on whether a run is worth improving, change cards that predict their own outcome, trials, numbered generations that fall back on their own, and a living record of lessons. | private |
+| **Video Atlas** | A video making skill for Claude for product films: one rule per topic, built from a brief and a reference point, using the real product in use and grounding every claim on screen. | private |
 
 ### The GTM Coast
 GTM engineering as code.
@@ -65,7 +71,7 @@ Deep water, mostly unsurveyed.
 
 | Place | What it is | Port |
 |:--|:--|:--|
-| **Infi OS** | An AI-native operating system built from scratch, booting on bare metal. | private |
+| **Infi OS** | An AI-native operating system built from scratch, booting on bare metal on its own kernel. | private |
 | **Observer** | A personal AI that lives on your own computer, learns from many models and keeps a personal knowledge graph. | private |
 | **Axon and Axon 2.0** | An AI-native system intelligence layer: self-monitoring, self-healing and human-approved, with Claude, OpenAI, Gemini or a local model. | [Axon](https://github.com/Swarno1996/Axon) · [Axon 2.0](https://github.com/Swarno1996/Axon-2.0) |
 | **aios** | An AI control plane for Linux, with a Windows port. | private |
@@ -104,4 +110,4 @@ I'm open to collaborating on open source, GTM automation and AI systems. Write t
 
 > ⭐ **Fun fact:** my brain works like a computer, logical with a very high IOPS.
 
-<sub>The chart is drawn in code with the hand-ink kit from Design Atlas; the source is in <a href="assets/source">assets/source</a>.</sub>
+<sub>The chart is drawn in code with the hand-ink kit from Design Atlas, and set on a slow swell by <code>wave.py</code>; the source is in <a href="assets/source">assets/source</a>.</sub>
